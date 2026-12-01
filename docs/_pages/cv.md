@@ -16,7 +16,7 @@ redirect_from:
 
 <p class="cv-summary">I am a Postdoctoral Researcher at the Chair of Software Engineering at Ruhr University Bochum. I completed my Doctorate (Dr. rer. nat.) in Secure Software Engineering at Paderborn University in 2026. My research combines static program analysis with data privacy. Before that, I did my M.Sc. at Chennai Mathematical Institute and research stints at IIT Bombay and IISc Bangalore.</p>
 
-## Work Experience
+## Academic Positions
 <p class="cv-subtitle">Where I worked and what I did</p>
 
 <div class="cv-timeline">
@@ -40,7 +40,7 @@ redirect_from:
 </div>
 
 <div class="cv-item">
-<div class="cv-date">Summer 2019</div>
+<div class="cv-date">May 2019 – July 2019</div>
 <div class="cv-body">
 <p class="cv-title">Research Assistant</p>
 <p class="cv-place">Department of Computer Science and Automation, IISc Bangalore, India</p>
