@@ -10,7 +10,7 @@ author_profile: false
 ![](images/dagstuhl.jpg){:width="250"}
 {:refdef}
 
-Hi! I am Mugdha Khedkar <small>(pronunciation: <a href="#" onclick="document.getElementById('nameAudio').play(); return false;" title="Play pronunciation">🔊</a>).</small><audio id="nameAudio"><source src="{{ '/assets/audio/mugdha-khedkar.mp3' | relative_url }}" type="audio/mpeg"></audio> I am a Research Associate at [Heinz Nixdorf Institut](https://www.hni.uni-paderborn.de/) at Paderborn University, Germany. I recently completed my Doctorate _(Dr. rer. nat.)_ under the supervision of [Prof. Dr. Eric Bodden](https://www.bodden.de/) in the [Secure Software Engineering group](https://www.hni.uni-paderborn.de/sse/). 
+Hi! I am Mugdha Khedkar <small>(pronunciation: <a href="#" onclick="document.getElementById('nameAudio').play(); return false;" title="Play pronunciation">🔊</a>).</small><audio id="nameAudio"><source src="{{ '/assets/audio/mugdha-khedkar.mp3' | relative_url }}" type="audio/mpeg"></audio> I am a Postdoctoral Researcher at the [Chair of Software Engineering](https://se.rub.de/) led by [Prof. Dr. Thorsten Berger](https://se.rub.de/thorsten-berger/) at [Ruhr University Bochum](https://www.ruhr-uni-bochum.de/en), Germany. I recently completed my Doctorate _(Dr. rer. nat.)_ at Paderborn University under the supervision of [Prof. Dr. Eric Bodden](https://www.bodden.de/) in the [Secure Software Engineering group](https://www.hni.uni-paderborn.de/sse/).
 
 My research lies at the intersection of program analysis and data privacy. I build static analysis tools that help Android apps comply with the GDPR, and I study how developers, privacy experts and legal professionals can collaborate more effectively on privacy assessments. My goal is privacy tooling that is accurate and also genuinely useful to the people responsible for protecting user data.
 
@@ -22,8 +22,11 @@ My research lies at the intersection of program analysis and data privacy. I bui
 
 <div class="news-box">
 <ul class="dated-rows news-rows">
+<li><span class="dated-when">Dec 2026</span><div markdown="1">
+I joined the [Chair of Software Engineering](https://se.rub.de/) of [Prof. Dr. Thorsten Berger](https://se.rub.de/thorsten-berger/) at Ruhr University Bochum as a Postdoctoral Researcher. <span class="badge-new">NEW</span>
+</div></li>
 <li><span class="dated-when">Sep 2026</span><div markdown="1">
-I [successfully defended](https://www.hni.uni-paderborn.de/en/message/wir-gratulieren-mugdha-khedkar-zu-ihrer-bestandenen-promotionspruefung) my Doctoral Dissertation at Paderborn University 🎓🎉. <span class="badge-new">NEW</span>
+I [successfully defended](https://www.hni.uni-paderborn.de/en/message/wir-gratulieren-mugdha-khedkar-zu-ihrer-bestandenen-promotionspruefung) my Doctoral Dissertation at Paderborn University 🎓🎉.
 
 <div class="photo-row" markdown="1">
 ![PhD defense photo 1](/assets/PhD.jpg){: .announcement-photo}

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Mugdha Khedkar"
 title_separator          : "-"
 name                     : &name "Mugdha Khedkar"
-description              : &description "Mugdha Khedkar builds static analysis tools that help Android apps comply with the GDPR, bridging developers and privacy experts. PhD, Paderborn University."
+description              : &description "Mugdha Khedkar builds static analysis tools that help Android apps comply with the GDPR, bridging developers and privacy experts. Postdoctoral Researcher, Ruhr University Bochum."
 url                      : "https://mugdhakhedkar.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/mugdhak30.io"
@@ -86,9 +86,8 @@ author:
   name             : "Mugdha Khedkar"
   honorific        : "Dr."  # shown before the name in the sidebar profile only
   avatar           : "dagstuhl.jpg"
-  bio              : "Research Associate, Secure Software Engineering, Universität Paderborn"
+  bio              : "Postdoctoral Researcher, Software Engineering, Ruhr University Bochum"
   location         : "Germany"
-  #employer         :  "Universität Paderborn"
 #  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=E737Q-wAAAAJ&hl=en"
   email            : "mugdha.khedkar@upb.de"
@@ -107,7 +106,7 @@ author:
 #  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : "mugdha-khedkar-1410a3102"
-  linkedin_headline: "PhD in Computer Science | Research Associate at HNI, Universität Paderborn | Software Engineering | Data Protection"  # shown on the LinkedIn cards
+  linkedin_headline: "Postdoc@RUB | Software Engineering | Data Protection"  # shown on the LinkedIn cards
   orcid            : "https://orcid.org/0009-0003-0434-381X"
   dblp             : "https://dblp.org/pid/342/8311.html"
   pinterest        :

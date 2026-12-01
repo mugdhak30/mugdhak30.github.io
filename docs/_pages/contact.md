@@ -12,4 +12,4 @@ author_profile: true
 
 {% include contact-rows.html %}
 
-For students seeking a thesis topic, organizational information [here](https://mugdhakhedkar.com/info_for_students/) might interest you.
+[comment]: <> (For students seeking a thesis topic, organizational information [here]https://mugdhakhedkar.com/info_for_students/ might interest you.)

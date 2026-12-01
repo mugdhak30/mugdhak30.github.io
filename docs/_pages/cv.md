@@ -2,7 +2,7 @@
 layout: archive
 title: ""
 seo_title: "CV"
-description: "CV of Mugdha Khedkar, Research Associate in Secure Software Engineering at Paderborn University."
+description: "CV of Mugdha Khedkar, Postdoctoral Researcher at the Chair of Software Engineering, Ruhr University Bochum."
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -14,7 +14,7 @@ redirect_from:
 <a class="cv-button" href="{{ '/assets/MK_Resume.pdf' | relative_url }}">Full CV (PDF)</a>
 </div>
 
-<p class="cv-summary">I am a Research Associate in Secure Software Engineering at Paderborn University, where I completed my Doctorate (Dr. rer. nat.) in 2026. My research combines static program analysis with data privacy. Before that, I did my M.Sc. at Chennai Mathematical Institute and research stints at IIT Bombay and IISc Bangalore.</p>
+<p class="cv-summary">I am a Postdoctoral Researcher at the Chair of Software Engineering at Ruhr University Bochum. I completed my Doctorate (Dr. rer. nat.) in Secure Software Engineering at Paderborn University in 2026. My research combines static program analysis with data privacy. Before that, I did my M.Sc. at Chennai Mathematical Institute and research stints at IIT Bombay and IISc Bangalore.</p>
 
 ## Work Experience
 <p class="cv-subtitle">Where I worked and what I did</p>
@@ -22,7 +22,16 @@ redirect_from:
 <div class="cv-timeline">
 
 <div class="cv-item">
-<div class="cv-date">Feb 2021 – now</div>
+<div class="cv-date">Dec 2026 – now</div>
+<div class="cv-body">
+<p class="cv-title">Postdoctoral Researcher</p>
+<p class="cv-place">Chair of Software Engineering, Ruhr-Universität Bochum, Germany</p>
+<p class="cv-detail">PI: <a href="https://se.rub.de/thorsten-berger/">Prof. Dr. Thorsten Berger</a></p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date">Feb 2021 – Nov 2026</div>
 <div class="cv-body">
 <p class="cv-title">Research Associate</p>
 <p class="cv-place">Secure Software Engineering, Heinz Nixdorf Institut, Universität Paderborn, Germany</p>
