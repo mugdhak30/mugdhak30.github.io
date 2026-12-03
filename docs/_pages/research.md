@@ -28,6 +28,6 @@ You can also find my publications on my [Google Scholar page](https://scholar.go
 
 ## Research Interests
 
-I have worked on static program analysis, data privacy and protection, and conducted empirical and usability-driven studies surrounding such analyses. I am open to working on broader topics in the future. If you’re interested in collaborating or have opportunities, please feel free to <a href="mailto:mugdha.khedkar@upb.de"><strong>get in touch</strong></a>!
+I have worked on static program analysis, data privacy and protection, and conducted empirical and usability-driven studies surrounding such analyses. I am open to working on broader topics in the future. If you’re interested in collaborating or have opportunities, please feel free to <a href="mailto:mugdha.khedkar@rub.de"><strong>get in touch</strong></a>!
 
 <script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>

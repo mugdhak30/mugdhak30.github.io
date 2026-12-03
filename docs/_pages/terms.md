@@ -14,10 +14,12 @@ author_profile: true
 
 Mugdha Khedkar
 
-Email ID: [mugdha.khedkar@upb.de](mailto:mugdha.khedkar@upb.de) 
+Email ID: [mugdha.khedkar@rub.de](mailto:mugdha.khedkar@rub.de) 
 
-Address: Fürstenallee 11, 
-33102 Paderborn, 
+Address: Chair of Software Engineering, 
+Ruhr University Bochum, 
+Universitätsstraße 150, 
+44801 Bochum, 
 Germany
 
 ## Hosting: 
