@@ -11,6 +11,9 @@
     {% if site.facebook.username %}
       <li><a href="https://facebook.com/{{ site.facebook.username }}"><i class="fab fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
     {% endif %}
+    {% if site.author.university_profile %}
+      <li><a href="{{ site.author.university_profile }}"><i class="fas fa-university" aria-hidden="true"></i> University Profile</a></li>
+    {% endif %}
     {% if site.author.googlescholar %}
       <li><a href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar-square" aria-hidden="true"></i> Google Scholar</a></li>
     {% endif %}
